@@ -42518,6 +42518,22 @@
           "read_on": "2026-11-24"
         }
       ]
+    },
+    {
+      "vendor": "Sandscale",
+      "category": "AI Coding",
+      "description": "Firecracker microVM sandboxes and cloud workspaces for AI coding agents, reachable over a remote MCP server, CLI or TypeScript SDK. Free plan: 100 awake vCPU-hours a month, 3 boxes at once, 5 GB storage and one workspace.",
+      "tier": "Free",
+      "url": "https://sandscale.dev/pricing",
+      "tags": [
+        "ai",
+        "coding",
+        "sandbox",
+        "microvm",
+        "mcp",
+        "free tier"
+      ],
+      "verifiedDate": "2026-11-28"
     }
   ],
   "changes": []
